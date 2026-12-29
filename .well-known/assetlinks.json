@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.sudandar.app",
+        "sha256_cert_fingerprints": ["84:7E:6E:EB:75:12:82:35:E2:BC:E4:18:60:52:52:BF:02:38:0D:F7:7D:7C:21:61:A7:A2:94:E2:85:FE:89:B5"]
+      }
+    }]
